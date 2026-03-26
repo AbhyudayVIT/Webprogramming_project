@@ -6,9 +6,8 @@ A responsive, lightweight web application built using HTML, CSS, and Vanilla Jav
 
 ## 🔗 Live Deployment Link
 
-👉 **[Click here to view the Live Website](https://your-github-username.github.io/your-repository-name/)**
+👉 **[Click here to view the Live Website](https://abhyudayvit.github.io/Webprogramming_project/)**
 
-*(Note: Replace the link above with your actual GitHub Pages URL before submitting)*
 
 ---
 
